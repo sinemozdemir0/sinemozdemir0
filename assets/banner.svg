@@ -7,82 +7,64 @@
       <stop offset="0%" stop-color="#35000F"/>
       <stop offset="100%" stop-color="#800020"/>
     </linearGradient>
-
-    <clipPath id="clip">
-      <rect width="800" height="200"/>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#clip)">
+  <!-- Back wave -->
+  <path fill="#A82A50">
+    <animate
+      attributeName="d"
+      dur="4s"
+      repeatCount="indefinite"
+      values="
+      M0 0 H800 V150 Q600 230 400 150 T0 150 Z;
+      M0 0 H800 V180 Q600 100 400 180 T0 180 Z;
+      M0 0 H800 V150 Q600 230 400 150 T0 150 Z"
+    />
+  </path>
 
-    <rect width="800" height="135" fill="url(#bg)"/>
+  <!-- Middle wave -->
+  <path fill="#500016">
+    <animate
+      attributeName="d"
+      dur="5s"
+      repeatCount="indefinite"
+      values="
+      M0 0 H800 V140 Q600 210 400 140 T0 140 Z;
+      M0 0 H800 V170 Q600 110 400 170 T0 170 Z;
+      M0 0 H800 V140 Q600 210 400 140 T0 140 Z"
+    />
+  </path>
 
-    <!-- Back wave -->
-    <g>
-      <path d="M0 0 H1600 V165
-               Q1400 105 1200 165
-               T800 165 T400 165 T0 165 Z"
-            fill="#A82A50"/>
+  <!-- Front wave -->
+  <path fill="url(#bg)">
+    <animate
+      attributeName="d"
+      dur="6s"
+      repeatCount="indefinite"
+      values="
+      M0 0 H800 V145 Q600 190 400 145 T0 145 Z;
+      M0 0 H800 V160 Q600 115 400 160 T0 160 Z;
+      M0 0 H800 V145 Q600 190 400 145 T0 145 Z"
+    />
+  </path>
 
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        from="0 0"
-        to="-800 0"
-        dur="12s"
-        repeatCount="indefinite"/>
-    </g>
+  <!-- Name -->
+  <text x="400" y="69"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="44"
+        font-weight="700"
+        fill="#FFFFFF"
+        text-anchor="middle">
+    Sinem Özdemir
+  </text>
 
-    <!-- Middle wave -->
-    <g>
-      <path d="M0 0 H1600 V150
-               Q1400 210 1200 150
-               T800 150 T400 150 T0 150 Z"
-            fill="#500016"/>
+  <!-- Subtitle -->
+  <text x="400" y="103"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="17"
+        fill="#FFFFFF"
+        text-anchor="middle">
+    Computer Engineering Student
+  </text>
 
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        from="-800 0"
-        to="0 0"
-        dur="18s"
-        repeatCount="indefinite"/>
-    </g>
-
-    <!-- Front wave -->
-    <g>
-      <path d="M0 0 H1600 V145
-               Q1400 190 1200 145
-               T800 145 T400 145 T0 145 Z"
-            fill="url(#bg)"/>
-
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        from="0 0"
-        to="-800 0"
-        dur="24s"
-        repeatCount="indefinite"/>
-    </g>
-
-    <!-- Name -->
-    <text x="400" y="69"
-          font-family="Arial, Helvetica, sans-serif"
-          font-size="44"
-          font-weight="700"
-          fill="#FFFFFF"
-          text-anchor="middle">
-      Sinem Özdemir
-    </text>
-
-    <!-- Subtitle -->
-    <text x="400" y="103"
-          font-family="Arial, Helvetica, sans-serif"
-          font-size="17"
-          fill="#FFFFFF"
-          text-anchor="middle">
-      Computer Engineering Student
-    </text>
-
-  </g>
 </svg>

@@ -235,6 +235,9 @@ Supports R, I, S, B, U and J instruction formats.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg">
   <img alt="Animated contribution activity" src="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-dark.svg" width="100%">
 </picture>
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=sinemozdemir0&background=FFFFFF&border=8B2942&ring=8B2942&fire=681C35&currStreakNum=681C35&sideNums=681C35&currStreakLabel=8B2942&sideLabels=681C35&dates=956779&stroke=E8CBD5" width="85%" alt="GitHub Streak Stats" />
 
 <br/>
 

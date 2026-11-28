@@ -230,11 +230,7 @@ Supports R, I, S, B, U and J instruction formats.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg">
-  <img alt="Contribution Animation" src="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg" width="100%">
-</picture>
+<img src="https://ghchart.rshah.org/8B2942/sinemozdemir0" alt="GitHub Contribution Calendar" width="100%" />
 
 <br>
 

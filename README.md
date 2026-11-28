@@ -258,6 +258,6 @@ Supports R, I, S, B, U and J instruction formats.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2942,50:681C35,100:30101D&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
 
 </div>

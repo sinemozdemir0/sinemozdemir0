@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="130"
+     viewBox="0 0 800 87">
+
+  <defs>
+    <linearGradient id="bg">
+      <stop offset="0%" stop-color="#35000F"/>
+      <stop offset="100%" stop-color="#6D112B"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="#4A0018"
+        d="M0 20 Q200 36 400 20 T800 20 V87 H0 Z">
+    <animate
+      attributeName="d"
+      dur="7s"
+      repeatCount="indefinite"
+      values="
+      M0 20 Q200 36 400 20 T800 20 V87 H0 Z;
+      M0 24 Q200 8 400 24 T800 24 V87 H0 Z;
+      M0 20 Q200 36 400 20 T800 20 V87 H0 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"/>
+  </path>
+
+  <path fill="#500016"
+        d="M0 30 Q200 7 400 30 T800 30 V87 H0 Z">
+    <animate
+      attributeName="d"
+      dur="9s"
+      repeatCount="indefinite"
+      values="
+      M0 30 Q200 7 400 30 T800 30 V87 H0 Z;
+      M0 26 Q200 49 400 26 T800 26 V87 H0 Z;
+      M0 30 Q200 7 400 30 T800 30 V87 H0 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"/>
+  </path>
+
+  <path fill="url(#bg)"
+        d="M0 38 Q200 63 400 38 T800 38 V87 H0 Z">
+    <animate
+      attributeName="d"
+      dur="11s"
+      repeatCount="indefinite"
+      values="
+      M0 38 Q200 63 400 38 T800 38 V87 H0 Z;
+      M0 33 Q200 8 400 33 T800 33 V87 H0 Z;
+      M0 38 Q200 63 400 38 T800 38 V87 H0 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"/>
+  </path>
+
+</svg>

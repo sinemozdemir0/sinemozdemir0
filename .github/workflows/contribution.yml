@@ -11,6 +11,7 @@ on:
       - main
     paths:
       - ".github/workflows/contribution.yml"
+      - "scripts/generate_snake.py"
 
 permissions:
   contents: write
@@ -21,13 +22,16 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate contribution animation
-        uses: Platane/snk/svg-only@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: sinemozdemir0
-          outputs: |
-            dist/contribution-dark.svg?palette=github-dark&color_snake=#E8B4C8&color_dots=#21262D,#401424,#681C35,#9C3D56,#D38CA4
-            dist/contribution-light.svg?palette=github-light&color_snake=#58182E&color_dots=#EBEDF0,#F0CDD9,#C77D96,#9C3D56,#681C35
+          python-version: "3.12"
+
+      - name: Generate contribution animation
+        run: python scripts/generate_snake.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

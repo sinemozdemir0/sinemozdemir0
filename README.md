@@ -1,119 +1,261 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1e1b4b,100:4c1d95&height=160&section=header&text=Sinem%20Özdemir&fontSize=52&fontColor=ede9fe&animation=fadeIn&fontAlignY=55&desc=CS%20Student%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20TEKNOFEST%20Competitor&descAlignY=78&descSize=15&descColor=c4b5fd" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30101D,50:681C35,100:8B2942&height=230&section=header&text=Sinem%20%C3%96zdemir&fontSize=52&fontColor=F9E8EE&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20Student&descAlignY=55&descSize=18&descColor=E3BAC9" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3500&pause=1500&color=C77D96&center=true&vCenter=true&width=650&lines=Backend+Development+%26+Database+Systems;TUBITAK+2242+%7C+TEKNOFEST+Award+Winner;Startup+Co-Founder+%7C+MediQueue;Exploring+Cybersecurity)](https://git.io/typing-svg)
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&lines=Building+AI+for+education+%F0%9F%8E%93;TEKNOFEST+2025+%E2%80%94+Education+Technologies;Hackathon+competitor+%C2%B7+EdTech+builder;Always+shipping%2C+always+learning.)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%231e1b4b.svg?style=for-the-badge&logo=linkedin&logoColor=c4b5fd)](https://linkedin.com/in/sinem-ozdemir-)
-[![Email](https://img.shields.io/badge/Email-%231e1b4b.svg?style=for-the-badge&logo=microsoft-outlook&logoColor=c4b5fd)](mailto:sinemozdemir32@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%231e1b4b.svg?style=for-the-badge&logo=github&logoColor=c4b5fd)](https://github.com/sinemozdemir0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-58182E?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sinem-ozdemir-)
+[![Email](https://img.shields.io/badge/Email-58182E?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:sinemozdemir32@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-58182E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sinemozdemir0)
 
 </div>
 
-<br/>
+---
 
-### 👾 About Me
+## 01 / About Me
 
-- 🎓 2nd year CS student @ **Düzce University** (100% EN)
-- 🤖 Focused on **AI/ML** applied to real-world problems
-- 🚀 Currently: **TEKNOFEST Education Technologies**
-- 💼 Open to internship in AI & Software Engineering
-- 🌍 Ankara, Türkiye
+Third-year Computer Engineering student at **Düzce University**, enrolled in a fully English-taught program.
+
+Experienced in backend development, database design, REST API development and frontend technologies through academic projects and a voluntary software development internship.
+
+Award-winning project developer and startup co-founder with an interest in software engineering, database architecture and cybersecurity.
+
+- **Education:** Düzce University — Computer Engineering
+- **Primary Focus:** Backend Development & Database Systems
+- **Additional Experience:** Frontend Development
+- **Currently Learning:** Cybersecurity
+- **Availability:** Open to internship opportunities
+- **Location:** Türkiye
 
 ---
 
-<br/>
-
-## 🔬 Featured Projects
+## 02 / Achievements & Awards
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 🎓 TestED.io
-**TEKNOFEST 2025 · Education Technologies**
+<h2>3rd Place</h2>
 
-AI platform for LGS students. Tracks performance, delivers personalized feedback via a locally hosted LLM, and serves 4 different user roles.
+**TÜBİTAK 2242**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0d0d1a?style=flat-square&logo=fastapi&logoColor=c4b5fd)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d1a?style=flat-square&logo=postgresql&logoColor=c4b5fd)
-![Docker](https://img.shields.io/badge/Docker-0d0d1a?style=flat-square&logo=docker&logoColor=c4b5fd)
+University Students Research Project Competition
 
-`Random Forest` `K-Means` `Gradient Boosting` `IRT` `Qwen 2.5:7B`
+Award presented at TEKNOFEST
+
+![TestED](https://img.shields.io/badge/TestED.io-8B2942?style=for-the-badge)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 🏥 MEDIQUEUE — AI Health Tourism Platform
-**Hackathon · 2026 — 🥇 1st Place + Patent Award**
+<h2>1st Place</h2>
 
-Intelligent clinic management and patient-matching platform for Turkey's international health tourism market. ML-powered module connects patients with clinics based on treatment type, budget, and availability.
+**Entrepreneurship Marathon**
 
-![Python](https://img.shields.io/badge/Python-0d0d1a?style=flat-square&logo=python&logoColor=c4b5fd)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d0d1a?style=flat-square&logo=fastapi&logoColor=c4b5fd)
+150,000 TRY First Place Award
 
-`AI Matching Engine` `Clinic Dashboard` `KVKK/GDPR Compliant`
+![MediQueue](https://img.shields.io/badge/MediQueue-8B2942?style=for-the-badge)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### ⚡ EcoTrade — AI Energy Trading Platform
-**Hackathon · "Sürdürülebilir Enerji ile Geleceği Kodla" — 5th Place + Best Technical Depth Award**
+<h2>Patent Award</h2>
 
-Digital ecosystem that optimizes energy production and consumption using AI, with real-time pricing and settlement. Placed 5th out of 27 teams, special jury award for technical depth.
+**Entrepreneurship Marathon**
 
-![C#](https://img.shields.io/badge/C%23-0d0d1a?style=flat-square&logo=csharp&logoColor=c4b5fd)
+50,000 TRY Patent Award
 
-`Forecasting Models` `Real-time Pricing Engine` `Financial Settlement`
+![MediQueue](https://img.shields.io/badge/MediQueue-8B2942?style=for-the-badge)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### ⚙️ RISC-V Instruction Decoder
-**Systems Programming · C**
+<h2>5th Place</h2>
 
-Decodes 32-bit binary machine code into human-readable RISC-V assembly. Supports all major instruction formats: R, I, S, B, U, J.
+**Sustainable Energy Hackathon**
 
-![C](https://img.shields.io/badge/C-0d0d1a?style=flat-square&logo=c&logoColor=c4b5fd)
+Best Technical Depth Award
 
-`Computer Architecture` `Bitwise Operations` `Low-level Systems`
+5th out of 27 teams
+
+![EcoTrade](https://img.shields.io/badge/EcoTrade-8B2942?style=for-the-badge)
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
+
+## 03 / Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### TestED.io
+
+![Award](https://img.shields.io/badge/T%C3%9CB%C4%B0TAK_2242-3rd_Place-8B2942?style=flat-square)
+
+**Backend & Database Developer**
+
+AI-supported educational platform connecting students, teachers, parents and educational coaches within a unified ecosystem.
+
+**Contributions:**
+
+- Backend architecture
+- REST API development
+- Database design
+- AI service integration
+- Educational backend services
+
+![Python](https://img.shields.io/badge/Python-30101D?style=flat-square&logo=python&logoColor=E3BAC9)
+![FastAPI](https://img.shields.io/badge/FastAPI-30101D?style=flat-square&logo=fastapi&logoColor=E3BAC9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30101D?style=flat-square&logo=postgresql&logoColor=E3BAC9)
+![Docker](https://img.shields.io/badge/Docker-30101D?style=flat-square&logo=docker&logoColor=E3BAC9)
+
+[![Portfolio](https://img.shields.io/badge/View_Project_Portfolio-8B2942?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sinemozdemir0/TestED.io-Portfolio)
+
+</td>
+<td width="50%" valign="top">
+
+### MediQueue
+
+![Award](https://img.shields.io/badge/Award_Winning-Startup-8B2942?style=flat-square)
+
+**Co-Founder**
+
+Health tourism startup designed to connect international patients with healthcare providers in Türkiye.
+
+Recipient of entrepreneurship competition awards totaling **200,000 TRY**.
+
+**Current focus:**
+
+- Pre-MVP planning
+- Market validation
+- Clinic outreach
+- Business model development
+
+![HealthTech](https://img.shields.io/badge/HealthTech-30101D?style=flat-square)
+![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-30101D?style=flat-square)
+![MVP](https://img.shields.io/badge/Pre--MVP-30101D?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### EcoTrade
+
+![Award](https://img.shields.io/badge/Hackathon-5th_Place-8B2942?style=flat-square)
+
+AI-supported energy trading platform designed to optimize energy production, consumption and trading processes.
+
+Awarded **Best Technical Depth** by the competition jury.
+
+![CSharp](https://img.shields.io/badge/C%23-30101D?style=flat-square&logo=csharp&logoColor=E3BAC9)
+![Energy](https://img.shields.io/badge/Energy_Systems-30101D?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### RISC-V Instruction Decoder
+
+![Systems](https://img.shields.io/badge/Systems-Programming-8B2942?style=flat-square)
+
+C-based instruction decoder that converts 32-bit binary machine code into human-readable RISC-V assembly.
+
+Supports R, I, S, B, U and J instruction formats.
+
+![C](https://img.shields.io/badge/C-30101D?style=flat-square&logo=c&logoColor=E3BAC9)
+![Architecture](https://img.shields.io/badge/Computer_Architecture-30101D?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠 Tech Stack
+## 04 / Professional Experience
+
+### Büyük Savunma ve Yazılım A.Ş.
+
+**Voluntary Software Development Intern**
+
+*25 working days*
+
+- Participated in a web development project.
+- Contributed to frontend development.
+- Worked on database design and implementation.
+- Gained practical experience in professional software development processes.
+
+---
+
+## 05 / Technical Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0d0d1a?style=for-the-badge&logo=python&logoColor=c4b5fd)
-![C](https://img.shields.io/badge/C-0d0d1a?style=for-the-badge&logo=c&logoColor=c4b5fd)
-![C++](https://img.shields.io/badge/C++-0d0d1a?style=for-the-badge&logo=cplusplus&logoColor=c4b5fd)
-![SQL](https://img.shields.io/badge/SQL-0d0d1a?style=for-the-badge&logo=postgresql&logoColor=c4b5fd)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d0d1a?style=for-the-badge&logo=fastapi&logoColor=c4b5fd)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d1a?style=for-the-badge&logo=postgresql&logoColor=c4b5fd)
-![Docker](https://img.shields.io/badge/Docker-0d0d1a?style=for-the-badge&logo=docker&logoColor=c4b5fd)
-![Git](https://img.shields.io/badge/Git-0d0d1a?style=for-the-badge&logo=git&logoColor=c4b5fd)
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-58182E?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-58182E?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-58182E?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-58182E?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-58182E?style=for-the-badge&logoColor=white)
+
+### Backend & Database
+
+![FastAPI](https://img.shields.io/badge/FastAPI-30101D?style=for-the-badge&logo=fastapi&logoColor=E3BAC9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30101D?style=for-the-badge&logo=postgresql&logoColor=E3BAC9)
+![REST API](https://img.shields.io/badge/REST_API-30101D?style=for-the-badge)
+
+### Development Tools
+
+![Docker](https://img.shields.io/badge/Docker-58182E?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-58182E?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-58182E?style=for-the-badge&logo=github&logoColor=white)
+
+### Currently Learning
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-30101D?style=for-the-badge&logo=linux&logoColor=E3BAC9)
 
 </div>
 
-<br/>
-
 ---
 
+## 06 / Contribution Activity
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,100:1e1b4b&height=100&section=footer&fontColor=ede9fe" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg">
+  <img alt="Animated contribution activity" src="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sinemozdemir0&bg_color=0D1117&color=C77D96&line=8B2942&point=E6D5DC&area=true&area_color=58182E&hide_border=true&custom_title=Development%20Activity" width="98%" />
+
+</div>
+
+---
+
+## 07 / Areas of Interest
+
+`Backend Engineering` · `Database Architecture` · `Software Architecture` · `Cybersecurity` · `Technology Entrepreneurship`
+
+---
+
+<div align="center">
+
+**Open to Software Engineering & Cybersecurity Internship Opportunities**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2942,50:681C35,100:30101D&height=120&section=footer" width="100%" />
 
 </div>

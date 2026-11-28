@@ -10,42 +10,60 @@
   </defs>
 
   <!-- Back wave -->
-  <path fill="#A82A50">
+  <path fill="#A82A50"
+        d="M0 0 H800 V178 Q600 190 400 178 T0 178 Z">
+
     <animate
       attributeName="d"
-      dur="4s"
+      dur="12s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V150 Q600 230 400 150 T0 150 Z;
-      M0 0 H800 V180 Q600 100 400 180 T0 180 Z;
-      M0 0 H800 V150 Q600 230 400 150 T0 150 Z"
+      M0 0 H800 V178 Q600 190 400 178 T0 178 Z;
+      M0 0 H800 V174 Q600 162 400 174 T0 174 Z;
+      M0 0 H800 V178 Q600 190 400 178 T0 178 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
     />
+
   </path>
 
   <!-- Middle wave -->
-  <path fill="#500016">
+  <path fill="#500016"
+        d="M0 0 H800 V168 Q600 150 400 168 T0 168 Z">
+
     <animate
       attributeName="d"
-      dur="5s"
+      dur="15s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V140 Q600 210 400 140 T0 140 Z;
-      M0 0 H800 V170 Q600 110 400 170 T0 170 Z;
-      M0 0 H800 V140 Q600 210 400 140 T0 140 Z"
+      M0 0 H800 V168 Q600 150 400 168 T0 168 Z;
+      M0 0 H800 V172 Q600 190 400 172 T0 172 Z;
+      M0 0 H800 V168 Q600 150 400 168 T0 168 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
     />
+
   </path>
 
   <!-- Front wave -->
-  <path fill="url(#bg)">
+  <path fill="url(#bg)"
+        d="M0 0 H800 V160 Q600 180 400 160 T0 160 Z">
+
     <animate
       attributeName="d"
-      dur="6s"
+      dur="18s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V145 Q600 190 400 145 T0 145 Z;
-      M0 0 H800 V160 Q600 115 400 160 T0 160 Z;
-      M0 0 H800 V145 Q600 190 400 145 T0 145 Z"
+      M0 0 H800 V160 Q600 180 400 160 T0 160 Z;
+      M0 0 H800 V165 Q600 145 400 165 T0 165 Z;
+      M0 0 H800 V160 Q600 180 400 160 T0 160 Z"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
     />
+
   </path>
 
   <!-- Name -->

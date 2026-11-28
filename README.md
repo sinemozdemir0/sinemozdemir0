@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="./assets/banner.svg" width="100%" alt="Sinem Özdemir" />
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3500&pause=1500&color=C77D96&center=true&vCenter=true&width=650&lines=Backend+Development+%26+Database+Systems;TUBITAK+2242+%7C+TEKNOFEST+Award+Winner;Startup+Co-Founder+%7C+MediQueue;Exploring+Cybersecurity)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=19&amp;duration=3500&amp;pause=1500&amp;color=800020&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Backend+Development+%26+Database+Systems;TUBITAK+2242+%7C+TEKNOFEST+Award+Winner;Startup+Co-Founder+%7C+MediQueue;Exploring+Cybersecurity" alt="Typing animation" />
 
 <br/>
 

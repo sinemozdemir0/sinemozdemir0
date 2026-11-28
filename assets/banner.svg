@@ -11,16 +11,16 @@
 
   <!-- Back wave -->
   <path fill="#A82A50"
-        d="M0 0 H800 V178 Q600 190 400 178 T0 178 Z">
+        d="M0 0 H800 V178 Q600 198 400 178 T0 178 Z">
 
     <animate
       attributeName="d"
-      dur="12s"
+      dur="7s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V178 Q600 190 400 178 T0 178 Z;
-      M0 0 H800 V174 Q600 162 400 174 T0 174 Z;
-      M0 0 H800 V178 Q600 190 400 178 T0 178 Z"
+      M0 0 H800 V178 Q600 198 400 178 T0 178 Z;
+      M0 0 H800 V174 Q600 154 400 174 T0 174 Z;
+      M0 0 H800 V178 Q600 198 400 178 T0 178 Z"
       calcMode="spline"
       keyTimes="0;0.5;1"
       keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"
@@ -30,16 +30,16 @@
 
   <!-- Middle wave -->
   <path fill="#500016"
-        d="M0 0 H800 V168 Q600 150 400 168 T0 168 Z">
+        d="M0 0 H800 V168 Q600 140 400 168 T0 168 Z">
 
     <animate
       attributeName="d"
-      dur="15s"
+      dur="9s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V168 Q600 150 400 168 T0 168 Z;
-      M0 0 H800 V172 Q600 190 400 172 T0 172 Z;
-      M0 0 H800 V168 Q600 150 400 168 T0 168 Z"
+      M0 0 H800 V168 Q600 140 400 168 T0 168 Z;
+      M0 0 H800 V172 Q600 200 400 172 T0 172 Z;
+      M0 0 H800 V168 Q600 140 400 168 T0 168 Z"
       calcMode="spline"
       keyTimes="0;0.5;1"
       keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"
@@ -49,16 +49,16 @@
 
   <!-- Front wave -->
   <path fill="url(#bg)"
-        d="M0 0 H800 V160 Q600 180 400 160 T0 160 Z">
+        d="M0 0 H800 V160 Q600 190 400 160 T0 160 Z">
 
     <animate
       attributeName="d"
-      dur="18s"
+      dur="11s"
       repeatCount="indefinite"
       values="
-      M0 0 H800 V160 Q600 180 400 160 T0 160 Z;
-      M0 0 H800 V165 Q600 145 400 165 T0 165 Z;
-      M0 0 H800 V160 Q600 180 400 160 T0 160 Z"
+      M0 0 H800 V160 Q600 190 400 160 T0 160 Z;
+      M0 0 H800 V165 Q600 135 400 165 T0 165 Z;
+      M0 0 H800 V160 Q600 190 400 160 T0 160 Z"
       calcMode="spline"
       keyTimes="0;0.5;1"
       keySplines="0.25 0.1 0.75 0.9;0.25 0.1 0.75 0.9"

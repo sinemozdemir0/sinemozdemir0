@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=13" width="100%" alt="Sinem Özdemir" />
+<img src="./assets/banner.svg?v=14" width="100%" alt="Sinem Özdemir" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=19&amp;duration=3500&amp;pause=1500&amp;color=800020&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Backend+Development+%26+Database+Systems;TUBITAK+2242+%7C+TEKNOFEST+Award+Winner;Startup+Co-Founder+%7C+MediQueue;Exploring+Cybersecurity" alt="Typing animation" />
 

@@ -237,7 +237,7 @@ Supports R, I, S, B, U and J instruction formats.
 </picture>
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sinemozdemir0&background=FFFFFF&border=8B2942&ring=8B2942&fire=681C35&currStreakNum=681C35&sideNums=681C35&currStreakLabel=8B2942&sideLabels=681C35&dates=956779&stroke=E8CBD5" width="85%" alt="GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com?user=sinemozdemir0&background=00000000&hide_border=true&ring=8B2942&fire=8B2942&currStreakNum=B45A78&sideNums=B45A78&currStreakLabel=B45A78&sideLabels=B45A78&dates=956779&stroke=C77D96&hide_current_streak=true" width="85%" alt="GitHub Contribution Statistics" />
 
 <br/>
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0D19,50:7A1F3D,100:B33C67&height=230&section=header&text=Sinem%20%C3%96zdemir&fontSize=52&fontColor=FFF7FA&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20Student&descAlignY=55&descSize=18&descColor=F8DCE5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0A14,50:65172F,100:9E2F58&height=230&section=header&text=Sinem%20%C3%96zdemir&fontSize=52&fontColor=FFF8FB&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20Student&descAlignY=55&descSize=18&descColor=F3CCD8" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3500&pause=1500&color=C77D96&center=true&vCenter=true&width=650&lines=Backend+Development+%26+Database+Systems;TUBITAK+2242+%7C+TEKNOFEST+Award+Winner;Startup+Co-Founder+%7C+MediQueue;Exploring+Cybersecurity)](https://git.io/typing-svg)
 

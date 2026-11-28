@@ -3,42 +3,86 @@
      viewBox="0 0 800 200">
 
   <defs>
-    <linearGradient id="burgundy"
-      x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="bg">
       <stop offset="0%" stop-color="#35000F"/>
-      <stop offset="50%" stop-color="#60001B"/>
       <stop offset="100%" stop-color="#800020"/>
     </linearGradient>
+
+    <clipPath id="clip">
+      <rect width="800" height="200"/>
+    </clipPath>
   </defs>
 
-  <path d="M0 0 H800 V192
-           C570 137 230 210 0 180 Z"
-        fill="#9C2348"/>
+  <g clip-path="url(#clip)">
 
-  <path d="M0 0 H800 V166
-           C540 218 260 144 0 190 Z"
-        fill="#500016"/>
+    <rect width="800" height="135" fill="url(#bg)"/>
 
-  <path d="M0 0 H800 V165
-           C530 183 250 208 0 170 Z"
-        fill="url(#burgundy)"/>
+    <!-- Back wave -->
+    <g>
+      <path d="M0 0 H1600 V165
+               Q1400 105 1200 165
+               T800 165 T400 165 T0 165 Z"
+            fill="#A82A50"/>
 
-  <text x="400" y="85"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="46"
-        font-weight="700"
-        fill="#FFFFFF">
-    Sinem Özdemir
-  </text>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="0 0"
+        to="-800 0"
+        dur="12s"
+        repeatCount="indefinite"/>
+    </g>
 
-  <text x="400" y="119"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="17"
-        font-weight="500"
-        fill="#FFFFFF">
-    Computer Engineering Student
-  </text>
+    <!-- Middle wave -->
+    <g>
+      <path d="M0 0 H1600 V150
+               Q1400 210 1200 150
+               T800 150 T400 150 T0 150 Z"
+            fill="#500016"/>
 
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="-800 0"
+        to="0 0"
+        dur="18s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <!-- Front wave -->
+    <g>
+      <path d="M0 0 H1600 V145
+               Q1400 190 1200 145
+               T800 145 T400 145 T0 145 Z"
+            fill="url(#bg)"/>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="0 0"
+        to="-800 0"
+        dur="24s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <!-- Name -->
+    <text x="400" y="69"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="44"
+          font-weight="700"
+          fill="#FFFFFF"
+          text-anchor="middle">
+      Sinem Özdemir
+    </text>
+
+    <!-- Subtitle -->
+    <text x="400" y="103"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="17"
+          fill="#FFFFFF"
+          text-anchor="middle">
+      Computer Engineering Student
+    </text>
+
+  </g>
 </svg>

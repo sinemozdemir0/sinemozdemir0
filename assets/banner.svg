@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="300"
+     viewBox="0 0 800 200">
+
+  <defs>
+    <linearGradient id="burgundy"
+      x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35000F"/>
+      <stop offset="50%" stop-color="#60001B"/>
+      <stop offset="100%" stop-color="#800020"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 0 H800 V192
+           C570 137 230 210 0 180 Z"
+        fill="#9C2348"/>
+
+  <path d="M0 0 H800 V166
+           C540 218 260 144 0 190 Z"
+        fill="#500016"/>
+
+  <path d="M0 0 H800 V165
+           C530 183 250 208 0 170 Z"
+        fill="url(#burgundy)"/>
+
+  <text x="400" y="85"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="46"
+        font-weight="700"
+        fill="#FFFFFF">
+    Sinem Özdemir
+  </text>
+
+  <text x="400" y="119"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="17"
+        font-weight="500"
+        fill="#FFFFFF">
+    Computer Engineering Student
+  </text>
+
+</svg>

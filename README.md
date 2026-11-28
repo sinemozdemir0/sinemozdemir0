@@ -238,8 +238,6 @@ Supports R, I, S, B, U and J instruction formats.
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sinemozdemir0&bg_color=0D1117&color=C77D96&line=8B2942&point=E6D5DC&area=true&area_color=58182E&hide_border=true&custom_title=Development%20Activity" width="98%" />
-
 </div>
 
 ---

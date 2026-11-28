@@ -10,7 +10,7 @@
   </defs>
 
   <!-- Back wave -->
-  <path fill="#541E24"
+  <path fill="#720D2B"
         d="M0 0 H800 V178 Q600 194 400 178 T0 178 Z">
 
     <animate

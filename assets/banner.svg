@@ -4,9 +4,9 @@
 
   <defs>
     <linearGradient id="bg">
-      <stop offset="0%" stop-color="#35000F"/>
-      <stop offset="100%" stop-color="#800020"/>
-    </linearGradient>
+  <stop offset="0%" stop-color="#35000F"/>
+  <stop offset="100%" stop-color="#6D112B"/>
+</linearGradient>
   </defs>
 
   <!-- Back wave -->

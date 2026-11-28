@@ -230,11 +230,15 @@ Supports R, I, S, B, U and J instruction formats.
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/8B2942/sinemozdemir0" alt="GitHub Contribution Calendar" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg?v=3">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sinemozdemir0/sinemozdemir0/output/contribution-light.svg?v=3" width="100%">
+</picture>
 
-<br>
+<br/>
 
-<img src="https://streak-stats.demolab.com/?user=sinemozdemir0&theme=default&background=FFFFFF&border=681C35&ring=8B2942&fire=681C35&currStreakNum=681C35&sideNums=681C35&currStreakLabel=8B2942&sideLabels=681C35&dates=956779&stroke=E8CBD5" width="85%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=sinemozdemir0&theme=default&background=FFFFFF&border=681C35&ring=8B2942&fire=681C35&currStreakNum=681C35&sideNums=681C35&currStreakLabel=8B2942&sideLabels=681C35&dates=956779&stroke=E8CBD5" width="60%" alt="GitHub Streak"/>
 
 </div>
 
